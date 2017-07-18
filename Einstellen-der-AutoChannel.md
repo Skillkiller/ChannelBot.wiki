@@ -11,6 +11,7 @@ Das Einstellen über den Chat ist eigentlich recht simple. Es gibt 1 wesentliche
 Mit ``/autochannel`` bekommt ihr eine kleine Hilfe vom Bot ausgegben.
 ### Add
 Mit dem Subcommand ``add`` kannst du den Voicechannel in dem du dich selbst gerade befindest zum Autochannel machen.
+
 ![](http://share.thecoin.de/20170719_0057_Nq5s4.png)
 
 Es kann dabei zu 2 Fehlern kommen
